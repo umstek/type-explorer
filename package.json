@@ -2,7 +2,7 @@
   "name": "umstek-type-explorer",
   "displayName": "Type Explorer (Preview)",
   "description": "The missing object browser for vscode",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "preview": true,
   "publisher": "umstek",
   "license": "MIT",
