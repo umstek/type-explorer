@@ -4,6 +4,12 @@ All notable changes to the "type-explorer" extension will be documented in this 
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.2.3] - 2026-12-29
+
+### Security
+
+- Updated every development dependency, which closes all open security alerts.
+
 ## [0.2.2] - 2026-12-29
 
 ### Changed
