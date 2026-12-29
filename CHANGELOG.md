@@ -4,6 +4,13 @@ All notable changes to the "type-explorer" extension will be documented in this 
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.2.2] - 2026-12-29
+
+### Changed
+
+- CI runs once, on `main`, and no longer on pull requests.
+- Replaced Renovate with Dependabot security updates.
+
 ## [0.2.1] - 2026-11-11
 
 ### Changed
